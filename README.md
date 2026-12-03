@@ -5,3 +5,4 @@ Merhaba, ben Keremcem Acur. AK Parti 19 Mayıs İlçe AR-GE Birim Başkanıyım 
 Hayatımın en güzel destekçisi: eşim Nisa Nehir Eş ❤️
 
 📱 [AKetkinlik](https://aketkinlik.com.tr)
+
